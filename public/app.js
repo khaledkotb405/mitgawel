@@ -53,9 +53,9 @@
     // كلمة أو جملة بحث: مفيش نقطة في أول كلمة ومفيش بروتوكول => بحث في بينج
     var firstWord = u.split(/\s+/)[0];
     if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(u) && firstWord.indexOf('.') === -1) {
-      return 'https://www.bing.com/search?q=' + encodeURIComponent(u);
+      return 'https://www.bing.com/search?q=' + u.trim().split(/\s+/).map(encodeURIComponent).join('+');
     }
-    u = u.replace(/\s+/g, '%20');
+    u = u.indexOf('?') === -1 ? u.replace(/\s+/g, '%20') : u.replace(/\s+/g, '+');
     if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(u)) u = 'https://' + u;
     try {
       var p = new URL(u);
