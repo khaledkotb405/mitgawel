@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متجول - بروكسي الويب</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="logo">م</div>
+    <div>
+      <h1>متجول</h1>
+      <p class="tag">بروكسي الويب الخاص بك</p>
+    </div>
+  </div>
+  <div id="state" class="state">جاهز</div>
+</header>
+
+<main id="home">
+  <h2 class="ask">اكتب عنوان الموقع اللي عايز تفتحه</h2>
+  <form id="go-form" autocomplete="off">
+    <input id="url" name="url" type="text" dir="ltr" inputmode="url" spellcheck="false"
+           placeholder="google.com" aria-label="عنوان الموقع">
+    <button id="go-btn" type="submit">افتح</button>
+  </form>
+  <p class="hint">مش محتاج تكتب https — اكتب الاسم وبس، زي <b>youtube.com</b> أو <b>duckduckgo.com</b></p>
+
+  <div class="quick" id="quick">
+    <button data-url="google.com">جوجل</button>
+    <button data-url="duckduckgo.com">دك دك جو</button>
+    <button data-url="youtube.com">يوتيوب</button>
+    <button data-url="wikipedia.org">ويكيبيديا</button>
+    <button data-url="aljazeera.net">الجزيرة</button>
+    <button data-url="facebook.com">فيسبوك</button>
+  </div>
+
+  <p id="error" class="error" hidden></p>
+</main>
+
+<section id="viewer" hidden>
+  <div class="bar">
+    <button id="btn-home" class="tb" title="الرئيسية">⌂ الرئيسية</button>
+    <button id="btn-back" class="tb" title="رجوع">→ رجوع</button>
+    <button id="btn-fwd" class="tb" title="تقدّم">تقدّم ←</button>
+    <div id="current" class="current" dir="ltr">—</div>
+    <button id="btn-reload" class="tb" title="تحديث">↻</button>
+    <button id="btn-open" class="tb" title="فتح في نافذة كاملة">نافذة كاملة</button>
+  </div>
+  <iframe id="frame" title="المحتوى" referrerpolicy="no-referrer"></iframe>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
