@@ -2,6 +2,7 @@
 const path = require('path');
 const os = require('os');
 const fs = require('fs');
+const RammerheadJSMemCache = require('./src/classes/RammerheadJSMemCache.js');
 
 const PORT = parseInt(process.env.PORT || '8080', 10);
 
@@ -10,6 +11,8 @@ module.exports = {
     port: PORT,
     crossDomainPort: null,
     publicDir: path.join(__dirname, 'public'),
+    // كاش في الذاكرة بدل القرص (الاستضافة المجانية بدون قرص دائم)
+    jsCache: new RammerheadJSMemCache(20 * 1024 * 1024),
     // جهاز واحد => بدون workers
     enableWorkers: false,
     workers: 1,
