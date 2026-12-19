@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: mitgawel
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install && node src/build.js
+    startCommand: node src/server.js
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
