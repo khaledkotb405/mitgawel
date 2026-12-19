@@ -50,7 +50,12 @@
   function normalize(raw) {
     var u = (raw || '').trim();
     if (!u) return null;
-    if (/\s/.test(u)) return null;
+    // كلمة أو جملة بحث: مفيش نقطة في أول كلمة ومفيش بروتوكول => بحث في بينج
+    var firstWord = u.split(/\s+/)[0];
+    if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(u) && firstWord.indexOf('.') === -1) {
+      return 'https://www.bing.com/search?q=' + encodeURIComponent(u);
+    }
+    u = u.replace(/\s+/g, '%20');
     if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(u)) u = 'https://' + u;
     try {
       var p = new URL(u);

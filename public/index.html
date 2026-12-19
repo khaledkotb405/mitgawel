@@ -11,7 +11,11 @@
 
 <header class="top">
   <div class="brand">
-    <div class="logo">م</div>
+    <div class="logo" aria-hidden="true">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8">
+        <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 4 5.6 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.6-4-9s1.4-6.5 4-9z"/>
+      </svg>
+    </div>
     <div>
       <h1>متجول</h1>
       <p class="tag">بروكسي الويب الخاص بك</p>
@@ -27,11 +31,11 @@
            placeholder="google.com" aria-label="عنوان الموقع">
     <button id="go-btn" type="submit">افتح</button>
   </form>
-  <p class="hint">مش محتاج تكتب https — اكتب الاسم وبس، زي <b>youtube.com</b> أو <b>duckduckgo.com</b></p>
+  <p class="hint">مش محتاج تكتب https — اكتب الاسم وبس زي <b>youtube.com</b>، أو اكتب كلمة بحث وهنبحثهالك</p>
 
   <div class="quick" id="quick">
     <button data-url="google.com">جوجل</button>
-    <button data-url="duckduckgo.com">دك دك جو</button>
+    <button data-url="bing.com">بينج</button>
     <button data-url="youtube.com">يوتيوب</button>
     <button data-url="wikipedia.org">ويكيبيديا</button>
     <button data-url="aljazeera.net">الجزيرة</button>
