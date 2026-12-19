@@ -1,0 +1,57 @@
+/*hammerhead|script|start*/if (typeof window !== 'undefined' && window){window['hammerhead|process-dom-method'] && window['hammerhead|process-dom-method']();if (window.__get$ && typeof __get$ === 'undefined')var __get$Loc = window.__get$Loc,__set$Loc = window.__set$Loc,__set$ = window.__set$,__get$ = window.__get$,__call$ = window.__call$,__get$Eval = window.__get$Eval,__proc$Script = window.__proc$Script,__proc$Html = window.__proc$Html,__get$PostMessage = window.__get$PostMessage,__get$ProxyUrl = window.__get$ProxyUrl,__rest$Array = window.__rest$Array,__rest$Object = window.__rest$Object,__arrayFrom$ = window.__arrayFrom$;} else {if (typeof __get$ === 'undefined')var __get$Loc = function(l){return l},__set$Loc = function(l,v){return l = v},__set$ = function(o,p,v){return o[p] = v},__get$ = function(o,p){return o[p]},__call$ = function(o,p,a){return o[p].apply(o,a)},__get$Eval = function(e){return e},__proc$Script = function(s){return s},__proc$Html = function(h){return h},__get$PostMessage = function(w,p){return arguments.length===1?w.postMessage:p},__get$ProxyUrl = function(u,d){return u},__rest$Array = function(a,i){return Array.prototype.slice.call(a, i)},__rest$Object = function(o,p){var k=Object.keys(o),n={};for(var i=0;i<k.length;++i)if(p.indexOf(k[i])<0)n[k[i]]=o[k[i]];return n},__arrayFrom$ = function(r){if(!r)return r;return!Array.isArray(r)&&"function"==typeof r[Symbol.iterator]?Array.from(r):r};if (typeof importScripts !== "undefined" && /\[native code]/g.test(importScripts.toString())) {self.__getWorkerSettings$ = function () {return null};try { var rhUrl = (location.origin || (location.protocol + "//" + location.host)) + "/worker-hammerhead.js"; if (self.trustedTypes && self.trustedTypes.createPolicy && !self["hammerhead|trusted-policy"]) try { Object.defineProperty(self, "hammerhead|trusted-policy", { value: self.trustedTypes.createPolicy("hammerhead", { createScriptURL: function (s) { return s; }, createScript: function (s) { return s; } }) }); } catch (e) {} importScripts(self["hammerhead|trusted-policy"] ? self["hammerhead|trusted-policy"].createScriptURL(rhUrl) : rhUrl); } catch (e) { (async function () { await import((location.origin || (location.protocol + "//" + location.host)) + "/worker-hammerhead.js"); })(); }}}(function(h){try{if(h){var m=h.rhSources||(h.rhSources=new Map()),a=[["1903:1c1z594","function(){\"use strict\";!function(e,t){var n=e.amplitude||{_q:[],_iq:{}};if(n.invoked)e.console&&console.error&&console.error(\"Amplitude snippet has been loaded.\");else{var r=function(e,t){e.prototype[t]=function(){return this._q.push({name:t,args:Array.prototype.slice.call(arguments,0)}),this}},s=function(e,t,n){return function(r){e._q.push({name:t,args:Array.prototype.slice.call(n,0),resolve:r})}},o=function(e,t,n){e[t]=function(){if(n)return{promise:new Promise(s(e,t,Array.prototype.slice.call(arguments)))}}},i=function(e){for(var t=0;t\u003cm.length;t++)o(e,m[t],!1);for(var n=0;n\u003cg.length;n++)o(e,g[n],!0)};n.invoked=!0;var u=t.createElement(\"script\");u.type=\"text/javascript\",u.integrity=\"sha384-x0ik2D45ZDEEEpYpEuDpmj05fY91P7EOZkgdKmq4dKL/ZAVcufJ+nULFtGn0HIZE\",u.crossOrigin=\"anonymous\",u.async=!0,u.src=\"https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz\",u.onload=function(){e.amplitude.runQueuedFunctions||console.log(\"[Amplitude] Error: could not load SDK\")};var a=t.getElementsByTagName(\"script\")[0];a.parentNode.insertBefore(u,a);for(var c=function(){return this._q=[],this},p=[\"add\",\"append\",\"clearAll\",\"prepend\",\"set\",\"setOnce\",\"unset\",\"preInsert\",\"postInsert\",\"remove\",\"getUserProperties\"],l=0;l\u003cp.length;l++)r(c,p[l]);n.Identify=c;for(var d=function(){return this._q=[],this},f=[\"getEventProperties\",\"setProductId\",\"setQuantity\",\"setPrice\",\"setRevenue\",\"setRevenueType\",\"setEventProperties\"],v=0;v\u003cf.length;v++)r(d,f[v]);n.Revenue=d;var m=[\"getDeviceId\",\"setDeviceId\",\"getSessionId\",\"setSessionId\",\"getUserId\",\"setUserId\",\"setOptOut\",\"setTransport\",\"reset\",\"extendSession\"],g=[\"init\",\"add\",\"remove\",\"track\",\"logEvent\",\"identify\",\"groupIdentify\",\"setGroup\",\"revenue\",\"flush\"];i(n),n.createInstance=function(e){return n._iq[e]={_q:[]},i(n._iq[e]),n._iq[e]},e.amplitude=n}}(window,document)}"],["1860:nt0k49","function(e,t){var n=e.amplitude||{_q:[],_iq:{}};if(n.invoked)e.console&&console.error&&console.error(\"Amplitude snippet has been loaded.\");else{var r=function(e,t){e.prototype[t]=function(){return this._q.push({name:t,args:Array.prototype.slice.call(arguments,0)}),this}},s=function(e,t,n){return function(r){e._q.push({name:t,args:Array.prototype.slice.call(n,0),resolve:r})}},o=function(e,t,n){e[t]=function(){if(n)return{promise:new Promise(s(e,t,Array.prototype.slice.call(arguments)))}}},i=function(e){for(var t=0;t\u003cm.length;t++)o(e,m[t],!1);for(var n=0;n\u003cg.length;n++)o(e,g[n],!0)};n.invoked=!0;var u=t.createElement(\"script\");u.type=\"text/javascript\",u.integrity=\"sha384-x0ik2D45ZDEEEpYpEuDpmj05fY91P7EOZkgdKmq4dKL/ZAVcufJ+nULFtGn0HIZE\",u.crossOrigin=\"anonymous\",u.async=!0,u.src=\"https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz\",u.onload=function(){e.amplitude.runQueuedFunctions||console.log(\"[Amplitude] Error: could not load SDK\")};var a=t.getElementsByTagName(\"script\")[0];a.parentNode.insertBefore(u,a);for(var c=function(){return this._q=[],this},p=[\"add\",\"append\",\"clearAll\",\"prepend\",\"set\",\"setOnce\",\"unset\",\"preInsert\",\"postInsert\",\"remove\",\"getUserProperties\"],l=0;l\u003cp.length;l++)r(c,p[l]);n.Identify=c;for(var d=function(){return this._q=[],this},f=[\"getEventProperties\",\"setProductId\",\"setQuantity\",\"setPrice\",\"setRevenue\",\"setRevenueType\",\"setEventProperties\"],v=0;v\u003cf.length;v++)r(d,f[v]);n.Revenue=d;var m=[\"getDeviceId\",\"setDeviceId\",\"getSessionId\",\"setSessionId\",\"getUserId\",\"setUserId\",\"setOptOut\",\"setTransport\",\"reset\",\"extendSession\"],g=[\"init\",\"add\",\"remove\",\"track\",\"logEvent\",\"identify\",\"groupIdentify\",\"setGroup\",\"revenue\",\"flush\"];i(n),n.createInstance=function(e){return n._iq[e]={_q:[]},i(n._iq[e]),n._iq[e]},e.amplitude=n}}"],["131:5e3s0g","function(e,t){e.prototype[t]=function(){return this._q.push({name:t,args:Array.prototype.slice.call(arguments,0)}),this}}"],["92:1iumgas","function(){return this._q.push({name:t,args:Array.prototype.slice.call(arguments,0)}),this}"],["122:2vxwir","function(e,t,n){e[t]=function(){if(n)return{promise:new Promise(s(e,t,Array.prototype.slice.call(arguments)))}}}"],["91:1df8aen","function(){if(n)return{promise:new Promise(s(e,t,Array.prototype.slice.call(arguments)))}}"],["110:1o1cogp","function(e){for(var t=0;t\u003cm.length;t++)o(e,m[t],!1);for(var n=0;n\u003cg.length;n++)o(e,g[n],!0)}"],["84:lh7wa4","function(e){return n._iq[e]={_q:[]},i(n._iq[e]),n._iq[e]}"]];for(var i=0;i<a.length;i++)m.set(a[i][0],a[i][1])}}catch(e){}})(typeof window!=="undefined"&&window["%hammerhead%"]);(function(h,s){try{if(h&&s){var m=h.rhPositions||(h.rhPositions=new Map());m.set(h.nativeMethods.scriptSrcGetter.call(s),[1,0,1,190,0,0,0,198,0,19,0,190,0,14,0,93,0,15,0,94,0,130,0,91,0,138,0,101,0,131,0,93,0,51,0,90,0,60,0,49,0,51,0,49,0,650,0,40,0,650,0,212,0,641,0,212,0,310,0,203,0,313,0,23,0,306,0,19,0,18,0,9,0,29,54,0,0,19])}}catch(e){}})(typeof window!=="undefined"&&window["%hammerhead%"],typeof document!=="undefined"&&document.currentScript);(function(h,s){try{if(h&&s){var m=h.rhResourceSizes||(h.rhResourceSizes=new Map());m.set(h.nativeMethods.scriptSrcGetter.call(s),[3397,1641])}}catch(e){}})(typeof window!=="undefined"&&window["%hammerhead%"],typeof document!=="undefined"&&document.currentScript);/*hammerhead|script|processing-header-end*/
+!function(){"use strict";!function(e,t){var n=e.amplitude||{_q:[],_iq:{}};if(n.invoked)e.console&&console.error&&console.error("Amplitude snippet has been loaded.");else{var r=function(e,t){ __set$(e.prototype,t,function(){return this._q.push({name:t,args:Array.prototype.slice.call(arguments,0)}),this;}) },s=function(e,t,n){return function(r){e._q.push({name:t,args:Array.prototype.slice.call(n,0),resolve:r})}},o=function(e,t,n){ __set$(e,t,function(){if(n)return{promise:new Promise(s(e,t,Array.prototype.slice.call(arguments)))};}) },i=function(e){for(var t=0;t<m.length;t++)o(e, __get$(m,t) ,!1);for(var n=0;n<g.length;n++)o(e, __get$(g,n) ,!0)};n.invoked=!0;var u=t.createElement("script");u.type="text/javascript",u.integrity="sha384-x0ik2D45ZDEEEpYpEuDpmj05fY91P7EOZkgdKmq4dKL/ZAVcufJ+nULFtGn0HIZE",u.crossOrigin="anonymous",u.async=!0,u.src="https://cdn.amplitude.com/libs/analytics-browser-2.0.0-min.js.gz",u.onload=function(){e.amplitude.runQueuedFunctions||console.log("[Amplitude] Error: could not load SDK")};var a=t.getElementsByTagName("script")[0];a.parentNode.insertBefore(u,a);for(var c=function(){return this._q=[],this},p=["add","append","clearAll","prepend","set","setOnce","unset","preInsert","postInsert","remove","getUserProperties"],l=0;l<p.length;l++)r(c, __get$(p,l) );n.Identify=c;for(var d=function(){return this._q=[],this},f=["getEventProperties","setProductId","setQuantity","setPrice","setRevenue","setRevenueType","setEventProperties"],v=0;v<f.length;v++)r(d, __get$(f,v) );n.Revenue=d;var m=["getDeviceId","setDeviceId","getSessionId","setSessionId","getUserId","setUserId","setOptOut","setTransport","reset","extendSession"],g=["init","add","remove","track","logEvent","identify","groupIdentify","setGroup","revenue","flush"];i(n),n.createInstance=function(e){return  __set$(n._iq,e,{_q:[]}) ,i( __get$(n._iq,e) ), __get$(n._iq,e) },e.amplitude=n}}(window,document)}();
+
+/**
+ * This is an example plugin that enriches all events by removing a list of keys from the
+ * event payload. This plugin is helpful in cases where users prefer not to use default
+ * values set by the @amplitude/analytics-browser library, for example:
+ * - `event.time`
+ * - `event.idfa`
+ * - `event.idva`
+ * - `event.ip`
+ *
+ * @param keysToRemove
+ * @returns EnrichmentPlugin
+ */
+const removeEventKeyEnrichment = (keysToRemove = []) => {
+  return {
+    name: 'remove-event-key-enrichment',
+    type: 'enrichment',
+    setup: async () => undefined,
+    execute: async (event) => {
+      for (var key of keysToRemove) {
+        delete event[key]
+      }
+      return event
+    },
+  }
+}
+
+// remove the time key using the enrichment plugin
+const removeTimeEnrichment = removeEventKeyEnrichment(['time'])
+
+/**
+ * IMPORTANT: install plugin before calling init to make sure plugin is added by the time
+ * init function is called, and events are flushed.
+ */
+amplitude.add(removeTimeEnrichment)
+
+// initialize the sdk
+amplitude.init("9e2bdeb55f3924a7de5241aae43f1d77", null, {
+  appVersion: '10.0',
+  defaultTracking: false,
+});
+
+if(typeof window.amplitudeOpenEvent !== "undefined") {
+  // Override the videoEmbed for SSR. for embed videos specifically.
+  if(window.amplitudeOpenEvent.event === "ArticleOpen") {
+    window.amplitudeOpenEvent.eventProperties.videoEmbedded = getMetaValue('hasVideo', 'name', false) ? 'Yes' : 'No'
+  }
+  amplitude.track(
+    window.amplitudeOpenEvent.event,
+    window.amplitudeOpenEvent.eventProperties
+  )
+  delete window.amplitudeOpenEvent
+}
+
+/*hammerhead|script|end*/
